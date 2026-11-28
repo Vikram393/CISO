@@ -22,10 +22,10 @@ import markdown
 # ---------------- Settings: edit these ----------------
 SITE_NAME = "Security Signal"
 TAGLINE = "Practical cybersecurity analysis for security and IT leaders"
-AUTHOR = "VK-Vikram Kolekar"
-SITE_URL = "https://vikram393.github.io/CISO"      # e.g. "https://yourname.github.io/security-signal" (needed for RSS + sitemap)
-BASE_PATH = "/CISO"     # "" for a root domain; "/repo-name" for a GitHub Pages project site
-TOPICS = ["Vulnerabilities", "Application Security", "Risk and Compliance",
+AUTHOR = "Vikram Kolekar (VK)"
+SITE_URL = "https://VK.github.io/security-signal"      # e.g. "https://yourname.github.io/security-signal" (needed for RSS + sitemap)
+BASE_PATH = "/security-signal"     # "" for a root domain; "/repo-name" for a GitHub Pages project site
+TOPICS = ["Lates Breaches","Vulnerabilities", "Application Security", "Risk and Compliance",
           "AI and Security", "SOC and Operations"]
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 KEV_LIMIT_PAGE = 100
