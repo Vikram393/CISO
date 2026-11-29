@@ -25,7 +25,7 @@ TAGLINE = "Practical cybersecurity analysis for security and IT leaders"
 AUTHOR = "Vikram Kolekar (VK)"
 SITE_URL = "https://security-signal.github.io/VK"      # e.g. "https://yourname.github.io/security-signal" (needed for RSS + sitemap)
 BASE_PATH = "/VK"     # "" for a root domain; "/repo-name" for a GitHub Pages project site
-TOPICS = ["Latest Breaches","Cyber Security Case studies", "AI and Security", "SOC and Operations", "Automations",]
+TOPICS = ["Latest Breaches","Cyber Security Case studies", "AI Security", "SOC Operations", "Automations",]
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 KEV_LIMIT_PAGE = 100
 # ------------------------------------------------------
