@@ -23,8 +23,8 @@ import markdown
 SITE_NAME = "Security Signal"
 TAGLINE = "Practical cybersecurity analysis for security and IT leaders"
 AUTHOR = "Vikram Kolekar (VK)"
-SITE_URL = "https://VK.github.io/security-signal"      # e.g. "https://yourname.github.io/security-signal" (needed for RSS + sitemap)
-BASE_PATH = "/security-signal"     # "" for a root domain; "/repo-name" for a GitHub Pages project site
+SITE_URL = "https://security-signal.github.io/VK"      # e.g. "https://yourname.github.io/security-signal" (needed for RSS + sitemap)
+BASE_PATH = "/VK"     # "" for a root domain; "/repo-name" for a GitHub Pages project site
 TOPICS = ["Lates Breaches","Vulnerabilities", "Application Security", "Risk and Compliance",
           "AI and Security", "SOC and Operations"]
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
