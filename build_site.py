@@ -23,12 +23,12 @@ TAGLINE = "Practical cybersecurity analysis for security and IT leaders"
 AUTHOR = "VK-Vikram Kolekar"
 SITE_URL = "https://security-signal.github.io/VK"
 BASE_PATH = "/VK"
-TOPICS = ["Vulnerabilities", "Application Security", "Risk and Compliance",
-          "AI and Security", "SOC and Operations"]
+TOPICS = ["Latest Breaches", "Breach Case-studies", "AI and Security",
+          "SOC and Operations", "Automations"]
 TOPIC_COLOURS = {
-    "Latest Breaches": "#ef4444", "Breach Case-Study": "#8b5cf6",
-    "ai-and-security": "#f59e0b", "Automations": "#06b6d4",
-    "soc-and-operations": "#10b981",
+    "Latest Breaches": "#ef4444", "Breach Case-studies": "#8b5cf6",
+    "AI and Security": "#f59e0b", "SOC and Operations": "#06b6d4",
+    "Automations": "#10b981",
 }
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 KEV_LIMIT_PAGE = 300
